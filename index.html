@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>PR-охват</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#000;--red:#d6002a;--line:#000;--grey:#ececec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Onest,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1{font-size:clamp(36px,5vw,60px);line-height:1.04;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.015em;text-wrap:balance;margin-bottom:28px}
+h3{font-size:21px;line-height:1.25;font-weight:800;margin-bottom:8px}
+p{max-width:66ch}
+a{color:inherit;text-underline-offset:4px}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.black{background:#000;color:#fff}.red{background:var(--red);color:#fff}.grey{background:var(--grey)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 26px;border:2px solid var(--red);background:var(--red);color:#fff;font:600 17px/1.2 Onest,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#000;border-color:#000}
+.black .btn:hover,.red .btn,.res .btn{background:#fff;color:#000;border-color:#fff}
+.red .btn:hover,.res .btn:hover{background:#000;color:#fff;border-color:#000}
+.btn.alt{background:none;color:inherit;border-color:currentColor}
+:focus-visible{outline:3px solid #0057ff;outline-offset:3px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:32px}
+.two{display:grid;gap:clamp(28px,5vw,72px)}
+@media(min-width:860px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.note{font-size:15px}
+.view[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid #000;padding:0 max(5vw,16px)}
+header .in{display:flex;align-items:center;justify-content:space-between;min-height:68px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:25px;letter-spacing:-.02em;text-decoration:none;padding:10px 0}
+nav{display:flex;gap:28px}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600;border-bottom:3px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--red)}
+#burger{display:none;width:48px;height:48px;background:none;border:0;padding:12px;cursor:pointer}
+#burger i{display:block;height:3px;background:#000;margin:5px 0}
+@media(max-width:980px){#burger{display:block}nav{display:none;width:100%;flex-direction:column;gap:0;padding-bottom:14px}nav.open{display:flex}nav a{min-height:50px;font-size:20px}}
+</style>
+<header><div class="in">
+<a class="logo" href="#home">PR-охват</a>
+<button id="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+<nav id="menu"><a href="#home">PR-охват</a><a href="#kombo">Комбо</a><a href="#info">Реклама или информация</a><a href="#media">Медиа-партнёрам</a><a href="#contacts">Контакты</a></nav>
+</div></header>
+
+<main>
+<div class="view" id="v-home">
+
+<style>
+.hero{display:grid}
+.hero>div{padding:clamp(36px,5vw,76px) max(5vw,16px)}
+.hero h1{margin-bottom:22px}
+.hero .lead{font-size:20px;line-height:1.45;margin-bottom:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 20px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}.hero>.txt{padding-right:4vw;padding-left:max(5vw,calc((100vw - 1240px)/2));align-self:center}}
+.paper{background:#fff;color:#000;max-width:520px;margin:auto;box-shadow:14px 14px 0 #000;padding:18px 20px 22px}
+.paper .top{display:flex;justify-content:space-between;border-bottom:3px solid #000;padding-bottom:8px;font-weight:800;font-size:17px}
+.paper .top span{font-weight:400;font-size:14px}
+.paper h3{margin:14px 0 10px;font-size:22px}
+.paper svg{display:block;width:100%}
+.bars i{display:block;height:7px;background:#d4d4d4;margin-top:9px}
+.tz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px;align-items:start}
+.tz div{font-size:13px;line-height:1.3;padding:6px}
+.tz .you{outline:4px solid var(--red);font-weight:600;position:relative}
+.tz small{display:block;font-size:13px;font-weight:400;margin-top:4px}
+.tag{background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:5px 10px;display:block;text-align:center;margin:12px auto 0;width:max-content;max-width:100%}
+.cap{font-size:14px;margin:26px auto 0;max-width:520px}
+</style>
+<section class="hero">
+<div class="txt">
+<h1>PR, который можно посчитать</h1>
+<p class="lead">Приводим читателей на информационные материалы: релизы, статьи и спецпроекты. Тизеры стоят на 1000+ сайтах. Вы видите, сколько людей заметили материал, перешли и дочитали.</p>
+<p><b>Охват бесплатно. Платите только за переходы.</b></p>
+<div class="acts"><a class="btn" href="#contacts">Рассчитать кампанию</a><button class="btn alt" data-go="report">Посмотреть отчёт</button></div>
+<p class="note">Бюджет от 150 000 ₽, НДС 5% включён</p>
+</div>
+<div class="red">
+<figure class="paper" aria-label="Пример тизера на странице СМИ">
+<div class="top">Городские новости<span>Общество</span></div>
+<h3>В городе открыли новую набережную</h3>
+<svg viewBox="0 0 480 170" role="img" aria-label="Набережная и река"><rect width="480" height="170" fill="#bfe3f5"/><circle cx="390" cy="42" r="22" fill="#fff"/><path d="M0 92V60h40V42h34v50h22V52h46v40h30V34h38v58h40V58h52v34h36V46h44v46h38V66h60v26z" fill="#6f8fa1"/><rect y="92" width="480" height="78" fill="#2c7da6"/><path d="M0 118h120M170 112h140M360 122h120" stroke="#8fcbe6" stroke-width="4"/><path d="M0 170V146Q240 118 480 146V170z" fill="#e9dcc3"/><path d="M0 146Q240 118 480 146" fill="none" stroke="#000" stroke-width="4"/><path d="M60 140v-46M180 130v-46M300 130v-46M420 140v-46" stroke="#000" stroke-width="4"/><g fill="#ffe38a"><circle cx="60" cy="92" r="7"/><circle cx="180" cy="82" r="7"/><circle cx="300" cy="82" r="7"/><circle cx="420" cy="92" r="7"/></g></svg>
+<div class="bars" aria-hidden="true"><i></i><i></i><i style="width:62%"></i></div>
+<div class="tz">
+<div><svg viewBox="0 0 100 66"><rect width="100" height="66" fill="#f3d06b"/><path d="M50 14c18 0 26 14 26 34H24c0-20 8-34 26-34z" fill="#b5532a"/><rect x="18" y="48" width="64" height="7" fill="#fff"/></svg>Пять пирогов на выходные</div>
+<div class="you"><svg viewBox="0 0 100 66"><rect width="100" height="66" fill="#0d5c63"/><path d="M34 22l16-8 16 8v26l-16 8-16-8z" fill="#c9f2d0"/><path d="M34 22l16 8 16-8M50 30v26" stroke="#0d5c63" stroke-width="2.5" fill="none"/><path d="M12 66c0-18 8-18 6-36M88 66c0-18-8-18-6-36" stroke="#6fd08c" stroke-width="5" fill="none"/></svg>Как делают упаковку из водорослей</div>
+<div><svg viewBox="0 0 100 66"><rect width="100" height="66" fill="#c8d6e8"/><path d="M0 66l30-40 20 24 14-16 36 32z" fill="#3e5872"/><path d="M30 26l9 12-9 5-8-6z" fill="#fff"/></svg>Куда поехать в январе</div>
+</div>
+<span class="tag">Так выглядит ваш материал</span>
+</figure>
+<p class="cap">Пример. Издание и новости вымышлены.</p>
+</div>
+</section>
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px}
+.nums dt{font-size:17px}.nums dd{font-size:clamp(36px,4.6vw,58px);font-weight:800;line-height:1.05;letter-spacing:-.02em}
+.nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:8px}
+</style>
+<section class="band black"><dl class="in nums">
+<div><dt>сайтов в сети</dt><dd>1000+</dd></div>
+<div><dt>показов в сутки</dt><dd>100+ млн</dd></div>
+<div><dt>аудитория сети</dt><dd>100+ млн</dd></div>
+<div><dt>география показов</dt><dd>Россия и СНГ</dd></div>
+</dl></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0;border-top:4px solid #000;list-style:none;padding:0}
+.steps li{padding:22px 24px 10px 0}
+.pain p{font-size:20px;line-height:1.5}
+</style>
+<section class="band"><div class="in">
+<div class="two pain" style="margin-bottom:56px"><h2 style="margin:0">Релиз вышел. А&nbsp;кто его прочитал?</h2><p>Агентство показывает клиенту список публикаций, а клиент спрашивает про людей. Мы берём уже готовый материал и приводим к нему читателей, поэтому у вас есть ответ в цифрах.</p></div>
+<ul class="steps">
+<li><h3>Вы даёте ссылку</h3>Релиз, статья, спецпроект или лендинг.</li>
+<li><h3>Мы делаем тизеры</h3>Несколько заголовков и картинок на один материал.</li>
+<li><h3>Люди видят их в СМИ</h3>Тизер стоит рядом с новостями на сайтах сети.</li>
+<li><h3>Читатель переходит к вам</h3>Клик ведёт сразу на ваш материал. За него вы и платите.</li>
+</ul>
+</div></section>
+
+<style>
+.fun{display:grid;gap:14px}
+.fun .r{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.fun .l{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.fun .l b{font-size:24px;font-weight:800;line-height:1.2;white-space:nowrap}
+.fun .b{height:26px;background:#000}.fun .y .b{background:var(--red)}
+.src{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:22px;font-weight:600}
+.src span::before{content:"";display:inline-block;width:14px;height:14px;background:#000;margin-right:8px;vertical-align:-1px}
+.src span+span::before{background:var(--red)}
+.ab{display:grid;gap:18px;margin-top:8px}
+.ab p{font-weight:600}.ab .b{height:14px;background:#000;margin:8px 0 4px}.ab .win .b{background:var(--red)}
+</style>
+<section class="band grey" id="report"><div class="in two">
+<div><h2>Два счётчика, одна воронка</h2>
+<p style="margin-bottom:16px">Наша система считает показы и клики. Ваша Яндекс Метрика показывает, сколько человек пришли и дочитали.</p>
+<p style="margin-bottom:34px"><b>Мы сверяем обе цифры вместе с вами.</b> Визиты и дочитывания вы видите у себя сами.</p>
+<h3>Проверяем, какой заголовок работает</h3>
+<div class="ab">
+<div class="win"><p>«Как делают упаковку из водорослей»</p><div class="b" style="width:100%"></div>CTR 0,52%</div>
+<div><p>«Новые материалы в производстве упаковки»</p><div class="b" style="width:46%"></div>CTR 0,24%</div>
+</div></div>
+<div><div class="src"><span>Наша система</span><span>Яндекс Метрика</span></div>
+<div class="fun" id="fun"></div>
+<p class="note" style="margin-top:20px">Пример отчёта и теста заголовков. Все цифры условные. Длина полос в воронке не в масштабе.</p></div>
+</div></section>
+
+<style>
+.calc{display:grid;gap:26px;align-content:start}
+.calc label{font-weight:600;display:block;margin-bottom:8px}
+.calc output{font-weight:800;font-size:30px;display:block}
+input[type=range]{width:100%;height:44px;accent-color:var(--red);cursor:pointer}
+.f{width:100%;min-height:52px;border:2px solid #000;background:#fff;color:#000;padding:10px 14px;font:400 17px Onest,Arial,sans-serif;border-radius:0}
+.res{background:var(--red);color:#fff;padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.res b{font-size:clamp(34px,4.4vw,58px);line-height:1;font-weight:800;letter-spacing:-.03em}
+.res p{margin:10px 0 24px}.res .btn{align-self:flex-start}
+</style>
+
+
+<section class="band black"><div class="in">
+<h2>Вы управляете кампанией</h2>
+<div class="cols" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))">
+<div><h3>Площадки</h3>Белый список: только те сайты, которые вы одобрили.</div>
+<div><h3>Аудитория</h3>География, устройства, интересы и поведение.</div>
+<div><h3>Контекст</h3>Показ рядом со статьями по вашим ключевым словам.</div>
+<div><h3>Лимиты</h3>Потолок по бюджету, показам и кликам.</div>
+<div><h3>PureClick</h3>Наш протокол чистоты: защищает клики от накрутки ботами.</div>
+</div></div></section>
+
+<style>
+.who>div{border-top:4px solid #000;padding-top:22px}
+.who ul{padding-left:20px;margin:14px 0 24px}.who li{margin-bottom:10px}
+</style>
+<section class="band"><div class="in two who">
+<div><h2>PR-агентствам</h2><p>Вам нужно защитить бюджет перед клиентом.</p>
+<ul><li>К списку публикаций добавляете воронку: увидели, перешли, дочитали.</li><li>Клиент сам проверяет визиты в своей Метрике.</li><li>Площадки согласованы заранее.</li><li>Тест заголовков показывает, что в новости цепляет людей.</li></ul>
+<a class="btn" href="#contacts">Обсудить проект клиента</a></div>
+<div><h2>Брендам</h2><p>Вам нужно, чтобы о новости узнали.</p>
+<ul><li>Платите за переходы, а не за обещание охвата.</li><li>Бюджет ограничен лимитом, который вы задали.</li><li>Подходит для релиза, статьи, спецпроекта и лендинга.</li><li>Материал ещё нигде не вышел? Поможет <a href="#kombo">Комбо</a>.</li></ul>
+<a class="btn" href="#contacts">Рассказать о новости</a></div>
+</div></section>
+
+<style>
+.is{display:grid;gap:0}
+.is>div{padding:clamp(28px,4vw,52px) max(5vw,16px)}
+.is ul{list-style:none;padding:0;font-size:19px;line-height:1.4}.is li{padding:14px 0;border-top:2px solid currentColor}
+@media(min-width:760px){.is{grid-template-columns:1fr 1fr}.is>div:first-child{padding-left:max(5vw,calc((100vw - 1240px)/2))}}
+</style>
+<section class="is">
+<div class="red"><h2>Это</h2><ul><li>Доставка читателей с оплатой за переход</li><li>Гарантированный объём кликов</li><li>Охват, который входит в цену клика</li><li>Трафик, который можно проверить</li></ul></div>
+<div class="grey"><h2>Это не</h2><ul><li>Редакционная публикация в топ-СМИ</li><li>Обещание конкретных изданий без белого списка</li><li>Медийная реклама с фиксированным числом показов</li><li>Гарантия заявок и продаж</li></ul></div>
+</section>
+
+<style>
+details{border-top:2px solid #000}details:last-of-type{border-bottom:2px solid #000}
+summary{cursor:pointer;font-weight:600;font-size:19px;padding:16px 0;min-height:44px}
+details p{padding:0 0 20px}
+</style>
+<section class="band"><div class="in two">
+<h2>Частые вопросы</h2>
+<div>
+<details open><summary>Вы гарантируете продажи?</summary><p>Нет. Мы работаем на охват, узнаваемость и чтение материала. Гарантируем число переходов.</p></details>
+<details><summary>Чьим цифрам верить, если они разошлись?</summary><p>Небольшая разница между счётчиками обычна: они считают разные события, клик и визит. Мы сверяем данные нашей системы с вашей Метрикой.</p></details>
+<details><summary>Можно выбрать конкретные сайты?</summary><p>Да, через белый список. Без него материал показывается по всей сети с учётом ваших настроек.</p></details>
+<details><summary>Мой материал считается рекламой?</summary><p>Зависит от цели и подачи. Если он сообщает факты, это информация. Если выделяет товар и побуждает купить, это реклама, и ей нужна маркировка. <a href="#info">Проверьте за пять вопросов</a>.</p></details>
+<details><summary>У нас ещё нет публикации. Что делать?</summary><p>Можно вести людей на страницу вашего сайта или сначала разместить материал в СМИ. Для этого есть <a href="#kombo">Комбо</a>.</p></details>
+</div></div></section>
+</div>
+
+<div class="view" id="v-kombo" hidden>
+<style>
+.ph{padding-block:clamp(48px,7vw,104px)}.ph h1{max-width:16ch;margin-bottom:22px}.ph p{font-size:20px;margin-bottom:26px}
+.sum{display:grid;gap:4px}
+.sum div{padding:26px clamp(18px,3vw,36px)}
+.sum b{display:block;font-size:clamp(26px,3.4vw,40px);font-weight:800;line-height:1.1;margin-bottom:6px}
+</style>
+<section class="band red ph"><div class="in"><h1>Публикация в СМИ и читатели к ней</h1><p>Размещаем релиз или спецпроект в СМИ, а затем приводим к нему людей через тизеры. В работе 700 изданий.</p><a class="btn" href="#contacts">Собрать комбо</a></div></section>
+<section class="band"><div class="in two">
+<div><h2>Что вы получаете</h2><p>Публикация даёт доверие и остаётся в поиске. Тизеры дают читателей сейчас. Вместе они закрывают обе задачи PR.</p></div>
+<div class="sum"><div class="grey"><b>Публикации в СМИ</b>Доверие к бренду и материалы, которые находят в поиске</div><div class="black"><b>Тизеры на 1000+ сайтах</b>Переходы на эти публикации с оплатой за клик</div><div class="red"><b>Одна воронка</b>Где вышло, кто увидел, кто перешёл</div></div>
+</div></section>
+<section class="band grey"><div class="in"><h2>Берём весь цикл на себя</h2>
+<ul class="steps">
+<li><h3>Анализ</h3>Смотрим, что о бренде видно в Яндексе, Google и ответах нейросетей.</li>
+<li><h3>Материалы</h3>Готовим релизы и статьи, связанные общей темой.</li>
+<li><h3>Размещение</h3>Публикуем в выбранных СМИ.</li>
+<li><h3>Читатели</h3>Запускаем тизеры на лучшие публикации.</li>
+<li><h3>Поиск и ИИ</h3>Оформляем тексты так, чтобы их проще находили поисковики и нейросети.</li>
+</ul>
+<p style="margin-top:28px"><b>Честно о поиске:</b> место в выдаче и ответах нейросетей определяют сами системы, поэтому его никто не может гарантировать.</p>
+</div></section>
+</div>
+
+<div class="view" id="v-info" hidden>
+<style>
+.cat{background:#fff;color:#000;padding:18px;box-shadow:12px 12px 0 #000}
+.cat+.cat{margin-top:30px}
+.cat h3{font-size:18px;margin-bottom:12px}
+.cat>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start}
+.cat>div>div{border:2px solid #bbb;padding:10px;font-size:14px;line-height:1.35}
+.cat svg{display:block;width:100%;margin-bottom:8px}
+.cat b{display:block;font-size:16px}
+.cat .hot{border:4px solid var(--red);font-weight:600}
+.cat .hot i{display:block;font-style:normal;background:var(--red);color:#fff;text-align:center;padding:5px 2px;margin-top:8px}
+.pair ul{padding-left:20px;margin-top:14px}.pair li{margin-bottom:8px}
+.pair>div{padding:clamp(22px,3vw,38px)}
+.pair q{display:block;font-size:23px;line-height:1.3;font-weight:800;margin-bottom:8px;quotes:"«" "»"}
+.test{display:grid;border-top:2px solid #000}
+.test fieldset{border:0;border-bottom:2px solid #000;margin:0;padding:16px 0;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+.test legend{float:left;flex:1 1 320px;font-weight:600;font-size:18px;line-height:1.4;padding:0}
+.test label{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-left:14px;cursor:pointer;font-weight:600}
+.test input{width:24px;height:24px;accent-color:var(--red)}
+#verdict{margin-top:26px;padding:24px;background:#000;color:#fff;font-size:18px}#verdict b{display:block;font-size:26px;line-height:1.2;margin-bottom:6px}
+.law{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 40px}
+.law li{border-top:2px solid #fff;padding:18px 0 24px}
+</style>
+<section class="band red"><div class="in two" style="align-items:center">
+<div><h1 style="margin-bottom:22px">Реклама или информация?</h1><p style="font-size:20px;margin-bottom:18px">Мы работаем с информационными материалами: они сообщают факты и помогают разобраться в теме.</p><p style="font-size:20px;margin-bottom:28px">Квалификацию определяет не формат публикации, а её цель и подача.</p><button class="btn" data-go="test">Проверить материал</button></div>
+<div>
+<div class="cat"><h3>Информация: все в одном ряду</h3><div class="c0"></div></div>
+<div class="cat"><h3>Реклама: один товар выделен</h3><div class="c1"></div></div>
+<p class="cap" style="max-width:none">Пример каталога. Модели и цены вымышлены.</p></div>
+</div></section>
+
+<section class="band"><div class="in"><h2>Материал сообщает или побуждает?</h2>
+<div class="two pair" style="gap:4px">
+<div class="grey"><h3>Информация</h3><q>Как делают упаковку из водорослей: сравнение трёх технологий</q><ul><li>Сообщает факты</li><li>Помогает ориентироваться в ассортименте, условиях или результатах исследований</li><li>Цель: информирование</li></ul></div>
+<div class="red"><h3>Реклама</h3><q>Лучшая упаковка на рынке. Закажите сегодня со скидкой</q><ul><li>Формирует интерес к конкретному объекту</li><li>Выделяет его среди однородных</li><li>Цель: продвижение</li></ul></div>
+</div><p class="note" style="margin-top:16px">Заголовки придуманы для примера.</p></div></section>
+
+<section class="band grey"><div class="in"><h2>Три признака рекламы</h2>
+<ul class="steps"><li><h3>Объект</h3>Можно определить организацию, товар, услугу или бренд.</li><li><h3>Выделение</h3>Подача отличает его от множества однородных предложений.</li><li><h3>Интерес</h3>Содержание и контекст направлены на продвижение объекта на рынке.</li></ul>
+<p style="margin-top:26px">Источник: Руководство ФАС № 821/23. Само упоминание товара или компании ещё не делает материал рекламой.</p></div></section>
+
+<section class="band" id="test"><div class="in"><h2>Проверьте материал за пять вопросов</h2>
+<div class="test" id="qs"></div>
+<div id="verdict" role="status"></div>
+<p class="note" style="margin-top:14px">Это предварительная проверка, а не юридическое заключение. Проверяйте и статью, и тизер к ней.</p></div></section>
+
+<section class="band black"><div class="in"><h2>Что закон не относит к рекламе</h2>
+<ul class="law"><li><h3>Обязательная информация</h3>Её раскрытия требует федеральный закон.</li><li><h3>Справочные и аналитические материалы</h3>Если их основная цель не продвижение.</li><li><h3>Объявления вне бизнеса</h3>Объявления людей и организаций, не связанные с предпринимательством.</li><li><h3>Сведения на товаре и упаковке</h3>О товаре, изготовителе, импортёре или экспортёре.</li><li><h3>Оформление товара</h3>Если элементы не относятся к другому товару.</li><li><h3>Органичные упоминания в произведениях</h3>Если сами по себе они не рекламные.</li></ul>
+<p style="margin-top:12px">Источник: статья 2 Закона о рекламе.</p></div></section>
+
+<section class="band"><div class="in two"><h2 style="margin:0">Проверяем до запуска</h2><div>
+<p style="margin-bottom:14px"><b>Информационный материал</b> запускаем с таким же нейтральным тизером: факты, без оценок и призывов купить.</p>
+<p style="margin-bottom:14px"><b>Рекламный материал</b> запускаем только с маркировкой и по правилам Закона о рекламе.</p>
+<p style="margin-bottom:26px"><b>Спорный материал</b> предлагаем показать юристу или запустить как рекламу.</p><a class="btn" href="#contacts">Прислать материал</a></div></div></section>
+</div>
+
+<div class="view" id="v-media" hidden>
+<style>
+.ex{width:100%;height:auto;display:block}.ex text{font:600 17px Onest,Arial,sans-serif}
+</style>
+<section class="band black ph"><div class="in two"><div><h1>Обмен трафиком для медиа и блогов</h1><p>Поставьте блок рекомендаций и обменивайтесь читателями с сетью из 1000+ сайтов. Без рекламного бюджета.</p><a class="btn" href="#contacts">Подключить сайт</a></div>
+<svg class="ex" viewBox="0 0 480 330" role="img" aria-label="Ваш сайт и сайты сети обмениваются читателями"><rect x="10" y="60" width="180" height="210" fill="#fff"/><rect x="10" y="60" width="180" height="34" fill="#d6002a"/><text x="24" y="83" fill="#fff">Ваш сайт</text><g fill="#cfcfcf"><rect x="24" y="110" width="150" height="54"/><rect x="24" y="176" width="150" height="8"/><rect x="24" y="192" width="110" height="8"/></g><g fill="#d6002a"><rect x="24" y="216" width="44" height="38"/><rect x="77" y="216" width="44" height="38"/><rect x="130" y="216" width="44" height="38"/></g><g fill="#fff"><rect x="330" y="20" width="140" height="80"/><rect x="330" y="125" width="140" height="80"/><rect x="330" y="230" width="140" height="80"/></g><g fill="#000"><text x="344" y="66">Новости</text><text x="344" y="171">Журнал</text><text x="344" y="276">Блог</text></g><g fill="none" stroke-width="5"><path d="M200 130H308" stroke="#fff"/><path d="M320 200H212" stroke="#ff4d6d"/></g><path d="M304 120l18 10-18 10z" fill="#fff"/><path d="M216 190l-18 10 18 10z" fill="#ff4d6d"/><text x="212" y="114" fill="#fff">отдаёте</text><text x="212" y="230" fill="#fff">получаете</text></svg></div></section>
+<section class="band"><div class="in"><h2>Что умеет блок</h2><div class="cols">
+<div><h3>Фильтр по категориям</h3>Вы решаете, с какими темами обмениваться.</div>
+<div><h3>Конструктор</h3>Настраиваете вид блока под дизайн своего сайта.</div>
+<div><h3>Свои приоритеты</h3>Направляете читателей на материалы, которые важны вам.</div>
+<div><h3>Статистика</h3>Видно, сколько переходов отдано и получено.</div>
+</div></div></section>
+</div>
+
+<div class="view" id="v-contacts" hidden>
+<style>
+form{display:grid;gap:18px}form label{font-weight:600;display:grid;gap:6px}
+.ck{display:flex!important;gap:12px;align-items:flex-start;font-weight:400!important;font-size:15px}
+.ck input{width:24px;height:24px;flex:none;accent-color:var(--red)}
+#done{font-weight:600;border:3px solid var(--red);padding:14px 16px}
+</style>
+<section class="band"><div class="in two">
+<div><h1 style="margin-bottom:22px">Пришлите ссылку на материал</h1><p style="font-size:20px;margin-bottom:32px">Ответим расчётом: сколько переходов получится и на каких площадках.</p>
+<h3>Что подготовить</h3><ul style="padding-left:20px"><li>ссылку на релиз, статью или лендинг</li><li>примерный бюджет, от 150 000 ₽</li><li>города и сроки кампании</li></ul>
+<p class="note" style="margin-top:32px">Телефон, почта и реквизиты появятся здесь.</p></div>
+<form id="form">
+<label>Кто вы<select class="f" id="who"><option>PR-агентство</option><option>Бренд</option><option>Медиа или блог</option></select></label>
+<label>Имя<input class="f" id="nm" autocomplete="name" required></label>
+<label>Телефон или почта<input class="f" id="ct" required></label>
+<label>Ссылка на материал<input class="f" id="ln" placeholder="Если уже есть"></label>
+<label>Задача<textarea class="f" id="ms" rows="4"></textarea></label>
+<label class="ck"><input type="checkbox" id="ok" required>Согласен на обработку персональных данных</label>
+<button class="btn">Получить расчёт</button>
+<p id="done" role="status" hidden>Это прототип: форма ещё не подключена, заявка никуда не отправлена.</p>
+</form></div></section>
+</div>
+</main>
+
+<style>footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px}</style>
+<footer class="band black" style="padding-block:36px"><div class="in"><span class="logo">PR-охват</span><div><a href="#home">PR-охват</a><a href="#kombo">Комбо</a><a href="#info">Реклама или информация</a><a href="#media">Медиа-партнёрам</a><a href="#contacts">Контакты</a></div></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),nf=n=>Math.floor(n).toLocaleString('ru-RU');
+const V=['home','kombo','info','media','contacts'];
+function show(){
+  const h=location.hash.slice(1),v=V.includes(h)?h:'home';
+  V.forEach(x=>$('v-'+x).hidden=x!==v);
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  $('menu').classList.remove('open');$('burger').setAttribute('aria-expanded','false');
+  scrollTo(0,0);
+}
+addEventListener('hashchange',show);
+$('burger').onclick=()=>$('burger').setAttribute('aria-expanded',$('menu').classList.toggle('open'));
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
+$('fun').innerHTML=[['Увидели тизер','2 500 000',100],['Кликнули','10 000',62],['Пришли на страницу','9 200',57,1],['Дочитали','4 600',29,1]].map(([a,b,w,y])=>`<div class="r ${y?'y':''}"><div class="l"><span>${a}</span><b>${b}</b></div><div class="b" style="width:${w}%"></div></div>`).join('');
+$('form').onsubmit=e=>{e.preventDefault();$('done').hidden=false};
+
+const lap='<svg viewBox="0 0 90 56"><rect x="16" y="4" width="58" height="38" fill="#000"/><rect x="20" y="8" width="50" height="30" fill="#9cc9dd"/><path d="M6 44h78l-6 8H12z" fill="#555"/></svg>';
+const card=(m,h)=>`<div class="${h?'hot':''}">${lap}Модель ${m}<b>79 990 ₽</b>${h?'Лучший выбор для работы<i>Купить сейчас</i>':'15,6″, 16 ГБ, 512 ГБ'}</div>`;
+document.querySelector('.c0').innerHTML=['A','B','C'].map(m=>card(m)).join('');
+document.querySelector('.c1').innerHTML=['A','B','C'].map(m=>card(m,m==='B')).join('');
+const Q=['Есть конкретный объект, который материал заметно выделяет?','Есть цель сформировать интерес именно к нему и продвинуть его?','Набор сведений одинаков для сопоставимых товаров или организаций?','Факты преобладают над похвалой и призывами?','Оформление, место и контекст соответствуют информационной функции?'];
+$('qs').innerHTML=Q.map((q,i)=>`<fieldset><legend>${q}</legend><span><label><input type="radio" name="q${i}" id="q${i}y" value="1">Да</label><label><input type="radio" name="q${i}" id="q${i}n" value="0">Нет</label></span></fieldset>`).join('');
+const ans=()=>Q.map((_,i)=>$(`q${i}y`).checked?1:$(`q${i}n`).checked?0:null);
+function check(){
+  const a=ans(),left=a.filter(x=>x===null).length;let t,d;
+  if(left)[t,d]=['Ответьте на все вопросы','Осталось: '+left];
+  else{const bad=a.slice(2).filter(x=>!x).length;
+    if(a[1]||(a[0]&&bad))[t,d]=['Похоже на рекламу','Нужна маркировка. Или измените подачу по существу и проверьте снова.'];
+    else if(!a[0]&&!bad)[t,d]=['Похоже на информацию','Признаков рекламы по вашим ответам не видно. Тизер тоже должен быть нейтральным.'];
+    else[t,d]=['Спорный случай','Есть отдельные признаки рекламы. Покажите материал юристу.'];}
+  $('verdict').innerHTML=`<b>${t}</b>${d}`;
+}
+$('qs').onchange=check;
+const F=['who','nm','ct','ln','ms'],hot=window.claude?.hot;
+hot?.snapshot?.(()=>({f:F.map(i=>$(i).value),a:ans()}));
+const start=d=>{d?.f?.forEach((x,i)=>{$(F[i]).value=x});d?.a?.forEach((x,i)=>{if(x!==null)$(`q${i}${x?'y':'n'}`).checked=true});check();show()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
