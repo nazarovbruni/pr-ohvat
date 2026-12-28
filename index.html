@@ -395,15 +395,16 @@ details p{padding:0 0 20px}
 
 <div class="view" id="v-contacts" hidden>
 <style>
-form{display:grid;gap:18px}form label{font-weight:600;display:grid;gap:6px}
+.need{background:var(--red);color:#fff;padding:clamp(24px,3vw,40px)}.need h2{font-size:clamp(26px,2.9vw,36px);margin-bottom:22px}
+.need ul{list-style:none;padding:0}.need li{border-top:2px solid #fff;padding:14px 0;font-size:18px;line-height:1.35}.need li:last-child{padding-bottom:0}.need b{display:block;font-size:26px;font-weight:800;line-height:1.2}
+form{display:grid;gap:18px;align-content:start}form label{font-weight:600;display:grid;gap:6px}
 .ck{display:flex!important;gap:12px;align-items:flex-start;font-weight:400!important;font-size:15px}
 .ck input{width:24px;height:24px;flex:none;accent-color:var(--red)}
 #done{font-weight:600;border:3px solid var(--red);padding:14px 16px}
 </style>
 <section class="band"><div class="in two">
 <div><h1 style="margin-bottom:22px">Пришлите ссылку на материал</h1><p style="font-size:20px;margin-bottom:32px">Ответим расчётом: сколько переходов получится и на каких площадках.</p>
-<h3>Что подготовить</h3><ul style="padding-left:20px"><li>ссылку на релиз, статью или лендинг</li><li>примерный бюджет, от 150 000 ₽</li><li>города и сроки кампании</li></ul>
-<p class="note" style="margin-top:32px">Телефон, почта и реквизиты появятся здесь.</p></div>
+<div class="need"><h2>С вас три вещи. С&nbsp;нас расчёт</h2><ul><li><b>Ссылка</b>на релиз, статью или лендинг</li><li><b>Бюджет</b>примерный, от 150 000 ₽</li><li><b>Города и сроки</b>где и когда нужны читатели</li></ul></div></div>
 <form id="form">
 <label>Кто вы<select class="f" id="who"><option>PR-агентство</option><option>Бренд</option><option>Медиа или блог</option></select></label>
 <label>Имя<input class="f" id="nm" autocomplete="name" required></label>
@@ -412,7 +413,7 @@ form{display:grid;gap:18px}form label{font-weight:600;display:grid;gap:6px}
 <label>Задача<textarea class="f" id="ms" rows="4"></textarea></label>
 <label class="ck"><input type="checkbox" id="ok" required>Согласен на обработку персональных данных</label>
 <button class="btn">Получить расчёт</button>
-<p id="done" role="status" hidden>Это прототип: форма ещё не подключена, заявка никуда не отправлена.</p>
+<p id="done" role="status" hidden>Открываем вашу почту с готовым письмом. Проверьте его и нажмите «Отправить». Если почта не открылась, напишите нам: <a href="mailto:pr@mibrf.ru">pr@mibrf.ru</a></p>
 </form></div></section>
 </div>
 <style>
@@ -429,8 +430,8 @@ form{display:grid;gap:18px}form label{font-weight:600;display:grid;gap:6px}
 </div></section>
 </main>
 
-<style>footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px}</style>
-<footer class="band black" style="padding-block:36px"><div class="in"><span class="logo">PR-охват</span><div><a href="#home">PR-охват</a><a href="#formats">Форматы</a><a href="#kombo">Комбо</a><a href="#info">Реклама или информация</a><a href="#media">Медиа-партнёрам</a><a href="#contacts">Контакты</a></div></div></footer>
+<style>footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:flex-start}.req p{font-size:16px}.req p a{font-size:20px;font-weight:600}footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px}</style>
+<footer class="band black" style="padding-block:36px"><div class="in"><div class="req"><span class="logo">PR-охват</span><p><a href="mailto:pr@mibrf.ru">pr@mibrf.ru</a></p><p>ООО «МИБ»<br>ИНН 9707032638 / ОГРН 1247700471787<br>127055, г. Москва, ул. Палиха, д. 7-9, к. 4</p></div><div><a href="#home">PR-охват</a><a href="#formats">Форматы</a><a href="#kombo">Комбо</a><a href="#info">Реклама или информация</a><a href="#media">Медиа-партнёрам</a><a href="#contacts">Контакты</a></div></div></footer>
 
 <script>
 {
@@ -450,7 +451,9 @@ document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$(b.dataset.go).
 $('fun').innerHTML=[['Увидели тизер','2 500 000',100],['Кликнули','10 000',62],['Пришли на страницу','9 200',57,1],['Дочитали','4 600',29,1]].map(([a,b,w,y])=>`<div class="r ${y?'y':''}"><div class="l"><span>${a}</span><b>${b}</b></div><div class="b" style="width:${w}%"></div></div>`).join('');
 function calc(){const b=+$('bud').value;$('budo').textContent=nf(b)+' ₽';$('clk').textContent=nf(b/20)+' – '+nf(b/5)}
 $('bud').oninput=calc;
-$('form').onsubmit=e=>{e.preventDefault();$('done').hidden=false};
+$('form').onsubmit=e=>{e.preventDefault();$('done').hidden=false;
+  const t=[['Кто вы','who'],['Имя','nm'],['Телефон или почта','ct'],['Ссылка на материал','ln'],['Задача','ms']].map(([a,i])=>a+': '+($(i).value.trim()||'не указано')).join('\r\n');
+  location.href='mailto:pr@mibrf.ru?subject='+encodeURIComponent('Заявка с сайта PR-охват')+'&body='+encodeURIComponent(t)};
 
 const lap='<svg viewBox="0 0 90 56"><rect x="16" y="4" width="58" height="38" fill="#000"/><rect x="20" y="8" width="50" height="30" fill="#9cc9dd"/><path d="M6 44h78l-6 8H12z" fill="#555"/></svg>';
 const card=(m,h)=>`<div class="${h?'hot':''}">${lap}Модель ${m}<b>79 990 ₽</b>${h?'Лучший выбор для работы<i>Купить сейчас</i>':'15,6″, 16 ГБ, 512 ГБ'}</div>`;
