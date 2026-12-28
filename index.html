@@ -81,8 +81,8 @@ nav a:hover,nav a[aria-current]{border-color:var(--red)}
 <h1>PR, который можно посчитать</h1>
 <p class="lead">Приводим читателей на информационные материалы: релизы, статьи и спецпроекты. Тизеры стоят на 1000+ сайтах. Вы видите, сколько людей заметили материал, перешли и дочитали.</p>
 <p><b>Охват бесплатно. Платите только за переходы.</b></p>
-<div class="acts"><a class="btn" href="#contacts">Рассчитать кампанию</a><button class="btn alt" data-go="report">Посмотреть отчёт</button></div>
-<p class="note">Бюджет от 150 000 ₽, НДС 5% включён</p>
+<div class="acts"><button class="btn" data-go="calc">Рассчитать кампанию</button><button class="btn alt" data-go="report">Посмотреть отчёт</button></div>
+<p class="note">Переход от 5 до 20 ₽. Бюджет от 150 000 ₽, НДС 5% включён</p>
 </div>
 <div class="red">
 <figure class="paper" aria-label="Пример тизера на странице СМИ">
@@ -164,7 +164,16 @@ input[type=range]{width:100%;height:44px;accent-color:var(--red);cursor:pointer}
 .res b{font-size:clamp(34px,4.4vw,58px);line-height:1;font-weight:800;letter-spacing:-.03em}
 .res p{margin:10px 0 24px}.res .btn{align-self:flex-start}
 </style>
-
+<section class="band" id="calc"><div class="in">
+<h2>Сколько читателей даст бюджет</h2>
+<div class="two">
+<div class="calc">
+<div><label for="bud">Бюджет</label><output id="budo" for="bud">150 000 ₽</output><input id="bud" type="range" min="150000" max="1500000" step="10000" value="150000"></div>
+<p><b>Цена перехода от 5 до 20 ₽.</b> Она зависит от темы и категории материала.</p>
+<p class="note">Диапазон посчитан по крайним ценам. Точное число назовём, когда увидим материал.</p>
+</div>
+<div class="res" aria-live="polite"><b id="clk">7 500 – 30 000</b><p>переходов на ваш материал</p><a class="btn" href="#contacts">Получить точный расчёт</a></div>
+</div></div></section>
 
 <section class="band black"><div class="in">
 <h2>Вы управляете кампанией</h2>
@@ -352,6 +361,8 @@ addEventListener('hashchange',show);
 $('burger').onclick=()=>$('burger').setAttribute('aria-expanded',$('menu').classList.toggle('open'));
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
 $('fun').innerHTML=[['Увидели тизер','2 500 000',100],['Кликнули','10 000',62],['Пришли на страницу','9 200',57,1],['Дочитали','4 600',29,1]].map(([a,b,w,y])=>`<div class="r ${y?'y':''}"><div class="l"><span>${a}</span><b>${b}</b></div><div class="b" style="width:${w}%"></div></div>`).join('');
+function calc(){const b=+$('bud').value;$('budo').textContent=nf(b)+' ₽';$('clk').textContent=nf(b/20)+' – '+nf(b/5)}
+$('bud').oninput=calc;
 $('form').onsubmit=e=>{e.preventDefault();$('done').hidden=false};
 
 const lap='<svg viewBox="0 0 90 56"><rect x="16" y="4" width="58" height="38" fill="#000"/><rect x="20" y="8" width="50" height="30" fill="#9cc9dd"/><path d="M6 44h78l-6 8H12z" fill="#555"/></svg>';
@@ -371,9 +382,9 @@ function check(){
   $('verdict').innerHTML=`<b>${t}</b>${d}`;
 }
 $('qs').onchange=check;
-const F=['who','nm','ct','ln','ms'],hot=window.claude?.hot;
+const F=['bud','who','nm','ct','ln','ms'],hot=window.claude?.hot;
 hot?.snapshot?.(()=>({f:F.map(i=>$(i).value),a:ans()}));
-const start=d=>{d?.f?.forEach((x,i)=>{$(F[i]).value=x});d?.a?.forEach((x,i)=>{if(x!==null)$(`q${i}${x?'y':'n'}`).checked=true});check();show()};
+const start=d=>{d?.f?.forEach((x,i)=>{$(F[i]).value=x});d?.a?.forEach((x,i)=>{if(x!==null)$(`q${i}${x?'y':'n'}`).checked=true});calc();check();show()};
 hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>
