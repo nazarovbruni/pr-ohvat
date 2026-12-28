@@ -167,10 +167,22 @@ input[type=range]{width:100%;height:44px;accent-color:var(--red);cursor:pointer}
 <div class="calc">
 <div><label for="bud">Бюджет</label><output id="budo" for="bud">200 000 ₽</output><input id="bud" type="range" min="200000" max="1500000" step="10000" value="200000"></div>
 <p><b>Цена перехода от 5 до 20 ₽.</b> Она зависит от темы и категории материала.</p>
-<p class="note">Диапазон посчитан по крайним ценам. Точное число назовём, когда увидим материал.</p>
+<p class="note">Диапазон посчитан по крайним ценам. Цену для вашей темы пришлём в прайс-листе.</p>
 </div>
 <div class="res" aria-live="polite"><b id="clk">10 000 – 40 000</b><p>переходов на ваш материал</p><a class="btn" href="#contacts">Получить точный расчёт</a></div>
-</div></div></section>
+</div>
+<style>
+.pl{border-top:4px solid #000;margin-top:clamp(40px,5vw,64px);padding-top:26px}
+.pl h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+.tps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px;margin:24px 0}
+.tps a{display:flex;align-items:center;min-height:56px;padding:10px 16px;border:2px solid #000;font-weight:600;text-decoration:none;line-height:1.25}
+.tps a:hover{background:#000;color:#fff}
+@media(max-width:600px){.tps{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tps a{font-size:15px;padding:10px 12px}}
+</style>
+<div class="pl" id="price"><h2>Прайс-лист по темам</h2><p>У каждой темы своя цена перехода. Выберите свою, и мы пришлём прайс&#8209;лист.</p>
+<div class="tps" id="tps"></div>
+<a class="btn" href="#contacts" data-price="">Запросить прайс-лист</a></div>
+</div></section>
 
 <section class="band black"><div class="in">
 <h2>Вы управляете кампанией</h2>
@@ -409,6 +421,7 @@ form{display:grid;gap:18px;align-content:start}form label{font-weight:600;displa
 <label>Кто вы<select class="f" id="who"><option>PR-агентство</option><option>Бренд</option><option>Медиа или блог</option></select></label>
 <label>Имя<input class="f" id="nm" autocomplete="name" required></label>
 <label>Телефон или почта<input class="f" id="ct" required></label>
+<label>Тема материала<select class="f" id="tp"><option>Не выбрана</option></select></label>
 <label>Ссылка на материал<input class="f" id="ln" placeholder="Если уже есть"></label>
 <label>Задача<textarea class="f" id="ms" rows="4"></textarea></label>
 <label class="ck"><input type="checkbox" id="ok" required>Согласен на обработку персональных данных</label>
@@ -452,7 +465,7 @@ $('fun').innerHTML=[['Увидели анонс','2 500 000',100],['Кликну
 function calc(){const b=+$('bud').value;$('budo').textContent=nf(b)+' ₽';$('clk').textContent=nf(b/20)+' – '+nf(b/5)}
 $('bud').oninput=calc;
 $('form').onsubmit=e=>{e.preventDefault();$('done').hidden=false;
-  const t=[['Кто вы','who'],['Имя','nm'],['Телефон или почта','ct'],['Ссылка на материал','ln'],['Задача','ms']].map(([a,i])=>a+': '+($(i).value.trim()||'не указано')).join('\r\n');
+  const t=[['Кто вы','who'],['Имя','nm'],['Телефон или почта','ct'],['Тема материала','tp'],['Ссылка на материал','ln'],['Задача','ms']].map(([a,i])=>a+': '+($(i).value.trim()||'не указано')).join('\r\n');
   location.href='mailto:pr@mibrf.ru?subject='+encodeURIComponent('Заявка с сайта PR-охват')+'&body='+encodeURIComponent(t)};
 
 const lap='<svg viewBox="0 0 90 56"><rect x="16" y="4" width="58" height="38" fill="#000"/><rect x="20" y="8" width="50" height="30" fill="#9cc9dd"/><path d="M6 44h78l-6 8H12z" fill="#555"/></svg>';
@@ -489,7 +502,11 @@ $('f8').innerHTML=[
 ['Фулскрин','Две крупные карточки на весь экран со счётчиком до закрытия.',M+ln(100,96,100,70)+'<div class="cov"><span class="cl">5 сек.</span>'+cd(0,1)+cd(2)+'</div>'],
 ['Возвратная страница','Подборка, которую видит читатель, когда собирается уйти.','<div class="m" style="border:0;font-size:18px;line-height:1.2">Уже уходите? У нас много интересного</div><div class="g">'+cd(0,1)+cd(1)+cd(3)+cd(2)+'</div>']
 ].map(([t,d,h])=>`<div><div class="ph1"><div>${h}</div></div><h3>${t}</h3><p>${d}</p></div>`).join('');
-const F=['bud','who','nm','ct','ln','ms'],hot=window.claude?.hot;
+const TP=['Недвижимость','Финансы','Авто','Технологии','Здоровье','Образование','Путешествия','Еда и напитки','Товары для дома','Культура и события','Промышленность','Другая тема'],PM='Пришлите, пожалуйста, прайс-лист.';
+$('tp').insertAdjacentHTML('beforeend',TP.map(t=>`<option>${t}</option>`).join(''));
+$('tps').innerHTML=TP.map(t=>`<a href="#contacts" data-price="${t}">${t}</a>`).join('');
+document.querySelectorAll('[data-price]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.price)$('tp').value=a.dataset.price;if(!$('ms').value.trim())$('ms').value=PM}));
+const F=['bud','who','nm','ct','ln','ms','tp'],hot=window.claude?.hot;
 hot?.snapshot?.(()=>({f:F.map(i=>$(i).value),a:ans()}));
 const start=d=>{d?.f?.forEach((x,i)=>{$(F[i]).value=x});d?.a?.forEach((x,i)=>{if(x!==null)$(`q${i}${x?'y':'n'}`).checked=true});calc();check();show()};
 hot?.ready?hot.ready(start):start(hot?.data);
