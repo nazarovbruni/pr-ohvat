@@ -226,6 +226,23 @@ input[type=range]{width:100%;height:44px;accent-color:var(--red);cursor:pointer}
 </section>
 
 <style>
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:30px 0}
+.vs>div{padding:clamp(16px,2.6vw,34px);background:#fff}.vs>.red{background:var(--red)}
+.vs h3{font-size:clamp(20px,2.4vw,30px);margin-bottom:16px}
+.vs dt{font-size:15px;margin-top:14px}.vs dd{font-weight:600;font-size:clamp(16px,1.6vw,20px);line-height:1.35}
+.dis{border:4px solid #000;background:#fff;padding:clamp(18px,2.6vw,30px);font-size:19px;line-height:1.45;max-width:none}
+</style>
+<section class="band grey" id="expect"><div class="in">
+<h2 style="margin-bottom:16px">Не меряйте PR линейкой performance</h2>
+<p style="font-size:20px">Это два разных инструмента. Они хорошо работают вместе, но не заменяют друг друга, и сравнивать их по одним метрикам нельзя.</p>
+<div class="vs">
+<div class="red"><h3>PR-охват</h3><dl><dt>Отвечает на вопрос</dt><dd>О нас узнали?</dd><dt>Что делает</dt><dd>Знакомит людей с новостью и брендом</dd><dt>Чем измеряем</dt><dd>Охват, переходы, дочитывания, запоминаемость</dd></dl></div>
+<div><h3>Performance</h3><dl><dt>Отвечает на вопрос</dt><dd>У нас купили?</dd><dt>Что делает</dt><dd>Работает с теми, кто готов купить</dd><dt>Чем измеряют</dt><dd>Заявки, продажи, стоимость заявки</dd></dl></div>
+</div>
+<p class="dis"><b>Договоримся на берегу.</b> PR&#8209;охват не гарантирует прямых заявок и продаж. Его задача: чтобы о вас узнали, прочитали и запомнили. Если нужны продажи завтра, начните с performance, а PR-охват подключите рядом.</p>
+</div></section>
+
+<style>
 details{border-top:2px solid #000}details:last-of-type{border-bottom:2px solid #000}
 summary{cursor:pointer;font-weight:600;font-size:19px;padding:16px 0;min-height:44px}
 details p{padding:0 0 20px}
@@ -426,6 +443,7 @@ form{display:grid;gap:18px;align-content:start}form label{font-weight:600;displa
 <label>Тема материала<select class="f" id="tp"><option>Не выбрана</option></select></label>
 <label>Ссылка на материал<input class="f" id="ln" placeholder="Если уже есть"></label>
 <label>Задача<textarea class="f" id="ms" rows="4"></textarea></label>
+<p class="note"><b>PR-охват работает на охват и узнаваемость.</b> Прямых заявок и продаж <a href="#home" data-exp>не гарантируем</a>.</p>
 <p class="note">Перед отправкой покажем <a href="#consent">согласие на обработку персональных данных</a> и <a href="#policy">политику</a>.</p>
 <button class="btn">Получить расчёт</button>
 <p id="done" role="status" hidden>Открываем вашу почту с готовым письмом. Проверьте его и нажмите «Отправить». Если почта не открылась, напишите нам: <a href="mailto:pr@mibrf.ru">pr@mibrf.ru</a></p>
@@ -523,6 +541,7 @@ $('burger').onclick=()=>$('burger').setAttribute('aria-expanded',$('menu').class
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
 $('fun').innerHTML=[['Увидели анонс','2 500 000',100],['Кликнули','10 000',62],['Пришли на страницу','9 200',57,1],['Дочитали','4 600',29,1]].map(([a,b,w,y])=>`<div class="r ${y?'y':''}"><div class="l"><span>${a}</span><b>${b}</b></div><div class="b" style="width:${w}%"></div></div>`).join('');
 function calc(){const b=+$('bud').value;$('budo').textContent=nf(b)+' ₽';$('clk').textContent=nf(b/20)+' – '+nf(b/5)}
+document.querySelector('[data-exp]').onclick=e=>{e.preventDefault();location.hash='home';setTimeout(()=>$('expect').scrollIntoView(),60)};
 $('bud').oninput=calc;
 const inner=v=>{const d=document.querySelector('#v-'+v+' .doc').cloneNode(true);d.querySelector('h1').remove();d.lastElementChild.remove();return d.innerHTML};
 $('dc').innerHTML=inner('consent');$('dp').innerHTML=inner('policy');
