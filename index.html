@@ -200,19 +200,6 @@ input[type=range]{width:100%;height:44px;accent-color:var(--red);cursor:pointer}
 </div></section>
 
 <style>
-.who>div{border-top:4px solid #000;padding-top:22px}
-.who ul{padding-left:20px;margin:14px 0 24px}.who li{margin-bottom:10px}
-</style>
-<section class="band"><div class="in two who">
-<div><h2>PR-агентствам</h2><p>Вам нужно защитить бюджет перед клиентом.</p>
-<ul><li>К списку публикаций добавляете воронку: увидели, перешли, дочитали.</li><li>Клиент сам проверяет визиты в своей Метрике.</li><li>Площадки и темы по соседству согласованы заранее.</li><li>Тест заголовков показывает, что в новости цепляет людей.</li></ul>
-<a class="btn" href="#contacts">Обсудить проект клиента</a></div>
-<div><h2>Брендам</h2><p>Вам нужно, чтобы о новости узнали.</p>
-<ul><li>Платите за переходы, а не за обещание охвата.</li><li>Бюджет ограничен лимитом, который вы задали.</li><li>Подходит для релиза, статьи, спецпроекта и лендинга.</li><li>Материал ещё нигде не вышел? Поможет <a href="#kombo">Комбо</a>.</li></ul>
-<a class="btn" href="#contacts">Рассказать о новости</a></div>
-</div></section>
-
-<style>
 .is{display:grid;gap:0}
 .is>div{padding:clamp(28px,4vw,52px) max(5vw,16px)}
 .is ul{list-style:none;padding:0;font-size:19px;line-height:1.4}.is li{padding:14px 0;border-top:2px solid currentColor}
@@ -426,6 +413,18 @@ form{display:grid;gap:18px}form label{font-weight:600;display:grid;gap:6px}
 <p id="done" role="status" hidden>Это прототип: форма ещё не подключена, заявка никуда не отправлена.</p>
 </form></div></section>
 </div>
+<style>
+.who>div{border-top:4px solid #000;padding-top:22px;display:flex;flex-direction:column;align-items:flex-start}.who .btn{margin-top:auto}#who-all.k li:has(a[href="#kombo"]){display:none}
+.who ul{padding-left:20px;margin:14px 0 24px}.who li{margin-bottom:10px}
+</style>
+<section class="band" id="who-all"><div class="in two who">
+<div><h2>PR-агентствам</h2><p>Вам нужно защитить бюджет перед клиентом.</p>
+<ul><li>К списку публикаций добавляете воронку: увидели, перешли, дочитали.</li><li>Клиент сам проверяет визиты в своей Метрике.</li><li>Площадки и темы по соседству согласованы заранее.</li><li>Тест заголовков показывает, что в новости цепляет людей.</li></ul>
+<a class="btn" href="#contacts">Обсудить проект клиента</a></div>
+<div><h2>Брендам</h2><p>Вам нужно, чтобы о новости узнали.</p>
+<ul><li>Платите за переходы, а не за обещание охвата.</li><li>Бюджет ограничен лимитом, который вы задали.</li><li>Подходит для релиза, статьи, спецпроекта и лендинга.</li><li>Материал ещё нигде не вышел? Поможет <a href="#kombo">Комбо</a>.</li></ul>
+<a class="btn" href="#contacts">Рассказать о новости</a></div>
+</div></section>
 </main>
 
 <style>footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px}</style>
@@ -438,6 +437,7 @@ const V=['home','formats','kombo','info','media','contacts'];
 function show(){
   const h=location.hash.slice(1),v=V.includes(h)?h:'home';
   V.forEach(x=>$('v-'+x).hidden=x!==v);
+  $('who-all').hidden=v==='media'||v==='contacts';$('who-all').classList.toggle('k',v==='kombo');
   document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   $('menu').classList.remove('open');$('burger').setAttribute('aria-expanded','false');
   scrollTo(0,0);
