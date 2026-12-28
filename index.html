@@ -40,17 +40,17 @@ a{color:inherit;text-underline-offset:4px}
 header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid #000;padding:0 max(5vw,16px)}
 header .in{display:flex;align-items:center;justify-content:space-between;min-height:68px;flex-wrap:wrap}
 .logo{font-weight:800;font-size:25px;letter-spacing:-.02em;text-decoration:none;padding:10px 0}
-nav{display:flex;gap:28px}
+nav{display:flex;gap:24px}
 nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600;border-bottom:3px solid transparent}
 nav a:hover,nav a[aria-current]{border-color:var(--red)}
 #burger{display:none;width:48px;height:48px;background:none;border:0;padding:12px;cursor:pointer}
 #burger i{display:block;height:3px;background:#000;margin:5px 0}
-@media(max-width:980px){#burger{display:block}nav{display:none;width:100%;flex-direction:column;gap:0;padding-bottom:14px}nav.open{display:flex}nav a{min-height:50px;font-size:20px}}
+@media(max-width:1100px){#burger{display:block}nav{display:none;width:100%;flex-direction:column;gap:0;padding-bottom:14px}nav.open{display:flex}nav a{min-height:50px;font-size:20px}}
 </style>
 <header><div class="in">
 <a class="logo" href="#home">PR-охват</a>
 <button id="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
-<nav id="menu"><a href="#home">PR-охват</a><a href="#kombo">Комбо</a><a href="#info">Реклама или информация</a><a href="#media">Медиа-партнёрам</a><a href="#contacts">Контакты</a></nav>
+<nav id="menu"><a href="#home">PR-охват</a><a href="#formats">Форматы</a><a href="#kombo">Комбо</a><a href="#info">Реклама или информация</a><a href="#media">Медиа-партнёрам</a><a href="#contacts">Контакты</a></nav>
 </div></header>
 
 <main>
@@ -79,7 +79,7 @@ nav a:hover,nav a[aria-current]{border-color:var(--red)}
 <section class="hero">
 <div class="txt">
 <h1>PR, который можно посчитать</h1>
-<p class="lead">Приводим читателей на информационные материалы: релизы, статьи и спецпроекты. Тизеры стоят на 1000+ сайтах. Вы видите, сколько людей заметили материал, перешли и дочитали.</p>
+<p class="lead">Приводим читателей на информационные материалы: релизы, статьи и спецпроекты. Тизеры стоят на 600+ площадках. Вы видите, сколько людей заметили материал, перешли и дочитали.</p>
 <p><b>Охват бесплатно. Платите только за переходы.</b></p>
 <div class="acts"><button class="btn" data-go="calc">Рассчитать кампанию</button><button class="btn alt" data-go="report">Посмотреть отчёт</button></div>
 <p class="note">Переход от 5 до 20 ₽. Бюджет от 150 000 ₽, НДС 5% включён</p>
@@ -106,12 +106,12 @@ nav a:hover,nav a[aria-current]{border-color:var(--red)}
 .nums dt{font-size:17px}.nums dd{font-size:clamp(36px,4.6vw,58px);font-weight:800;line-height:1.05;letter-spacing:-.02em}
 .nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:8px}
 </style>
-<section class="band black"><dl class="in nums">
-<div><dt>сайтов в сети</dt><dd>1000+</dd></div>
-<div><dt>показов в сутки</dt><dd>100+ млн</dd></div>
-<div><dt>аудитория сети</dt><dd>100+ млн</dd></div>
-<div><dt>география показов</dt><dd>Россия и СНГ</dd></div>
-</dl></section>
+<section class="band black"><div class="in"><dl class="nums" style="margin:0">
+<div><dt>площадок в сети</dt><dd>600+</dd></div>
+<div><dt>просмотров блока в месяц</dt><dd>385 млн</dd></div>
+<div><dt>уникальная аудитория</dt><dd>20 млн+</dd></div>
+<div><dt>кликов в месяц</dt><dd>3 млн+</dd></div>
+</dl><p class="note" style="margin-top:32px;max-width:none">Просмотр засчитан, если видна хотя бы половина блока. Россия 81,5%, Беларусь 10,6%, Казахстан 4,7%, другие страны 3,2%. Данные рекламного кабинета сети, сентябрь 2026.</p></div></section>
 
 <style>
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0;border-top:4px solid #000;list-style:none;padding:0}
@@ -241,7 +241,7 @@ details p{padding:0 0 20px}
 <section class="kh red"><div class="band ph" style="background:none"><div class="in"><h1>Публикация в&nbsp;СМИ и&nbsp;читатели к&nbsp;ней</h1><p>Размещаем релиз или спецпроект в СМИ, а затем приводим к нему людей через тизеры. В работе 700 изданий.</p><a class="btn" href="#contacts">Собрать комбо</a></div></div><img src="img/kombo.jpg" width="1672" height="938" alt="Пять человек вместе читают одну газету"></section>
 <section class="band"><div class="in two">
 <div><h2>Что вы получаете</h2><p>Публикация даёт доверие и остаётся в поиске. Тизеры дают читателей сейчас. Вместе они закрывают обе задачи PR.</p></div>
-<div class="sum"><div class="grey"><b>Публикации в СМИ</b>Доверие к бренду и материалы, которые находят в поиске</div><div class="black"><b>Тизеры на 1000+ сайтах</b>Переходы на эти публикации с оплатой за клик</div><div class="red"><b>Одна воронка</b>Где вышло, кто увидел, кто перешёл</div></div>
+<div class="sum"><div class="grey"><b>Публикации в СМИ</b>Доверие к бренду и материалы, которые находят в поиске</div><div class="black"><b>Тизеры на 600+ площадках</b>Переходы на эти публикации с оплатой за клик</div><div class="red"><b>Одна воронка</b>Где вышло, кто увидел, кто перешёл</div></div>
 </div></section>
 <section class="band grey"><div class="in"><h2>Берём весь цикл на себя</h2>
 <ul class="steps">
@@ -253,6 +253,52 @@ details p{padding:0 0 20px}
 </ul>
 <p style="margin-top:28px"><b>Честно о поиске:</b> место в выдаче и ответах нейросетей определяют сами системы, поэтому его никто не может гарантировать.</p>
 </div></section>
+</div>
+
+<div class="view" id="v-formats" hidden>
+<style>
+.fm{display:grid;gap:44px 36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.fm h2{font-size:30px;margin:26px 0 8px}
+.fm p+p{margin-top:12px}
+.ph1{background:#000;border-radius:30px;padding:10px;max-width:300px;margin:auto}
+.ph1>div{background:#fff;color:#000;border-radius:21px;overflow:hidden;height:470px;padding:14px;display:flex;flex-direction:column;gap:9px}
+.ph1 .m{font-weight:800;font-size:15px;border-bottom:3px solid #000;padding-bottom:7px}
+.ph1 .ln{height:7px;background:#d4d4d4;flex:none}
+.ph1 .rt{font-weight:800;font-size:15px;margin-top:4px}
+.ph1 .g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ph1 .g div{font-size:13px;line-height:1.25}
+.ph1 svg{display:block;width:100%;margin-bottom:5px}
+.ph1 .ad{outline:4px solid var(--red);outline-offset:2px;font-weight:600}
+.ph1 small{font-size:13px;font-weight:400;display:block}
+.bn{background:#0d5c63;color:#fff;padding:18px 16px;margin-top:4px}
+.bn b{display:block;font-size:21px;line-height:1.15;margin-bottom:12px}
+.bn span{display:inline-block;background:#fff;color:#000;font-weight:600;font-size:14px;padding:7px 12px}
+.vd{position:relative}.vd svg{margin:0}
+.vd i{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:var(--red)}
+.vd i::after{content:"";position:absolute;left:21px;top:16px;border:11px solid transparent;border-left:17px solid #fff;border-right:0}
+.cr{display:grid;gap:24px}
+.cr .l{display:flex;justify-content:space-between;gap:14px;align-items:end;font-weight:600}
+.cr .l b{font-size:34px;font-weight:800;line-height:1}
+.cr .b{height:26px;background:#000;margin:8px 0}.cr .top .b{background:var(--red)}
+</style>
+<section class="band black ph"><div class="in"><h1 style="max-width:20ch">Три формата на страницах СМИ</h1><p>Анонс стоит рядом с редакционными материалами, когда читатель уже дочитал статью. Во всех форматах вы платите за клик.</p><a class="btn" href="#contacts">Подобрать формат</a></div></section>
+<section class="band"><div class="in">
+<div class="fm">
+<div><div class="ph1"><div><div class="m">Городские новости</div><div class="ln"></div><div class="ln"></div><div class="ln" style="width:60%"></div><div class="rt">Читайте также</div><div class="g" id="tg"></div></div></div>
+<h2>ТГБ</h2><p><b>Текстово-графический блок.</b> Картинка и заголовок в блоке «Читайте также». Главный формат сети.</p><p>Подходит для релизов, статей и спецпроектов.</p><p>Оплата за клик, 5–20 ₽ в зависимости от темы.</p></div>
+<div><div class="ph1"><div><div class="m">Городские новости</div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="bn ad"><b>Фестиваль науки в вашем городе</b><span>Программа</span><small style="margin-top:12px">Реклама</small></div><div class="ln" style="margin-top:8px"></div><div class="ln"></div><div class="ln"></div><div class="ln" style="width:50%"></div><div class="ln" style="margin-top:8px"></div><div class="ln"></div><div class="ln" style="width:80%"></div></div></div>
+<h2>Баннер</h2><p><b>Медийный формат в том же блоке.</b> Стоит на тех же площадках, что и ТГБ.</p><p>Подходит для охвата и бренда.</p><p>Оплата только за клик, показы бесплатны.</p></div>
+<div><div class="ph1"><div><div class="m">Городские новости</div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="vd ad" id="vd"></div><div style="font-size:14px;font-weight:600">Как устроена лаборатория будущего<small>Реклама</small></div><div class="ln" style="margin-top:6px"></div><div class="ln"></div><div class="ln"></div><div class="ln" style="width:50%"></div></div></div>
+<h2>Инвидео</h2><p><b>Ролик внутри блока.</b> Человек смотрит его, не уходя со страницы СМИ.</p><p>Подходит, когда историю проще показать.</p><p>Оплата за клик. Объём подтверждаем на тесте.</p></div>
+</div>
+<p class="note" style="margin-top:36px">Примеры нарисованы, издание и анонсы вымышлены. Красная рамка показывает ваше размещение. Рекламные анонсы получают пометку «Реклама».</p>
+</div></section>
+<section class="band red"><div class="in two" style="align-items:center"><div><h2 style="margin-bottom:16px">Блок сам подстраивается под экран</h2><p style="font-size:20px">Он выбирает вид анонса под площадку, устройство и конкретный показ. Готовить отдельные макеты для телефона и компьютера не нужно.</p></div>
+<dl class="nums" style="margin:0"><div><dt>показов приходится на смартфоны</dt><dd>92,5%</dd></div><div><dt>средний CTR нативных форматов, у баннера 0,20%</dt><dd>1,09%</dd></div></dl></div></section>
+<section class="band"><div class="in two"><div><h2>Новость работает в 13 раз лучше слогана</h2><p style="margin-bottom:16px">Одна кампания, одни и те же площадки, три разных анонса. Поэтому готовим несколько заголовков и отключаем слабые.</p><p>Пиарщику это на руку: инфоповод здесь сильнее рекламного лозунга.</p></div>
+<div class="cr"><div><div class="l"><span>Имиджевый: бренд и слоган</span><b>0,2%</b></div><div class="b" style="width:7.4%"></div></div><div><div class="l"><span>Полезный: задача читателя</span><b>1,6%</b></div><div class="b" style="width:59.3%"></div></div><div class="top"><div class="l"><span>Новостной: инфоповод и факты</span><b>2,7%</b></div><div class="b"></div></div>
+<p class="note">CTR анонсов. Данные рекламного кабинета сети, кампания клиента.</p></div></div></section>
+<section class="band grey"><div class="in"><h2>Что мы берём на себя</h2><ul class="steps"><li><h3>Анонсы</h3>Пишем 3–5 заголовков и подбираем картинки. Вы утверждаете.</li><li><h3>Модерация</h3>Проверяем по Закону о рекламе, оформляем маркировку, если она нужна.</li><li><h3>Ведение</h3>Отключаем слабые анонсы и переносим бюджет на сильные.</li><li><h3>Отчёт</h3>Показываем результат по каждой площадке и каждому анонсу.</li></ul><p style="margin-top:28px;margin-bottom:22px">Создание анонсов входит в стоимость размещения.</p><a class="btn" href="#contacts">Подобрать формат</a></div></section>
 </div>
 
 <div class="view" id="v-info" hidden>
@@ -315,7 +361,7 @@ details p{padding:0 0 20px}
 <style>
 .ex{width:100%;height:auto;display:block}.ex text{font:600 17px Onest,Arial,sans-serif}
 </style>
-<section class="band black ph"><div class="in two"><div><h1>Обмен трафиком для медиа и блогов</h1><p>Поставьте блок рекомендаций и обменивайтесь читателями с сетью из 1000+ сайтов. Без рекламного бюджета.</p><a class="btn" href="#contacts">Подключить сайт</a></div>
+<section class="band black ph"><div class="in two"><div><h1>Обмен трафиком для медиа и блогов</h1><p>Поставьте блок рекомендаций и обменивайтесь читателями с сетью из 600+ площадок. Без рекламного бюджета.</p><a class="btn" href="#contacts">Подключить сайт</a></div>
 <svg class="ex" viewBox="0 0 480 330" role="img" aria-label="Ваш сайт и сайты сети обмениваются читателями"><rect x="10" y="60" width="180" height="210" fill="#fff"/><rect x="10" y="60" width="180" height="34" fill="#d6002a"/><text x="24" y="83" fill="#fff">Ваш сайт</text><g fill="#cfcfcf"><rect x="24" y="110" width="150" height="54"/><rect x="24" y="176" width="150" height="8"/><rect x="24" y="192" width="110" height="8"/></g><g fill="#d6002a"><rect x="24" y="216" width="44" height="38"/><rect x="77" y="216" width="44" height="38"/><rect x="130" y="216" width="44" height="38"/></g><g fill="#fff"><rect x="330" y="20" width="140" height="80"/><rect x="330" y="125" width="140" height="80"/><rect x="330" y="230" width="140" height="80"/></g><g fill="#000"><text x="344" y="66">Новости</text><text x="344" y="171">Журнал</text><text x="344" y="276">Блог</text></g><g fill="none" stroke-width="5"><path d="M200 130H308" stroke="#fff"/><path d="M320 200H212" stroke="#ff4d6d"/></g><path d="M304 120l18 10-18 10z" fill="#fff"/><path d="M216 190l-18 10 18 10z" fill="#ff4d6d"/><text x="212" y="114" fill="#fff">отдаёте</text><text x="212" y="230" fill="#fff">получаете</text></svg></div></section>
 <section class="band"><div class="in"><h2>Что умеет блок</h2><div class="cols">
 <div><h3>Фильтр по категориям</h3>Вы решаете, с какими темами обмениваться.</div>
@@ -350,12 +396,12 @@ form{display:grid;gap:18px}form label{font-weight:600;display:grid;gap:6px}
 </main>
 
 <style>footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px}</style>
-<footer class="band black" style="padding-block:36px"><div class="in"><span class="logo">PR-охват</span><div><a href="#home">PR-охват</a><a href="#kombo">Комбо</a><a href="#info">Реклама или информация</a><a href="#media">Медиа-партнёрам</a><a href="#contacts">Контакты</a></div></div></footer>
+<footer class="band black" style="padding-block:36px"><div class="in"><span class="logo">PR-охват</span><div><a href="#home">PR-охват</a><a href="#formats">Форматы</a><a href="#kombo">Комбо</a><a href="#info">Реклама или информация</a><a href="#media">Медиа-партнёрам</a><a href="#contacts">Контакты</a></div></div></footer>
 
 <script>
 {
 const $=i=>document.getElementById(i),nf=n=>Math.floor(n).toLocaleString('ru-RU');
-const V=['home','kombo','info','media','contacts'];
+const V=['home','formats','kombo','info','media','contacts'];
 function show(){
   const h=location.hash.slice(1),v=V.includes(h)?h:'home';
   V.forEach(x=>$('v-'+x).hidden=x!==v);
@@ -388,6 +434,10 @@ function check(){
   $('verdict').innerHTML=`<b>${t}</b>${d}`;
 }
 $('qs').onchange=check;
+const T=[...document.querySelectorAll('.tz svg')].map(x=>x.outerHTML);
+const car='<svg viewBox="0 0 100 66"><rect width="100" height="66" fill="#f0b48a"/><path d="M0 50h100v16H0z" fill="#444"/><path d="M14 48l6-14h16l8-10h26l10 12 8 3v9z" fill="#fff"/><circle cx="32" cy="50" r="7"/><circle cx="74" cy="50" r="7"/></svg>';
+$('tg').innerHTML=[['Пять пирогов на выходные',T[0]],['Как делают упаковку из водорослей',T[1],1],['Куда поехать в январе',T[2]],['Как подготовить машину к морозам',car]].map(([t,p,a])=>`<div class="${a?'ad':''}">${p}${t}</div>`).join('');
+$('vd').innerHTML='<svg viewBox="0 0 100 60"><rect width="100" height="60" fill="#dfe9ee"/><path d="M0 46h100v14H0z" fill="#8aa3ad"/><path d="M20 46V30l-6-0h16l-6 0v16z" fill="#fff"/><path d="M66 16h10v12l9 18H57l9-18z" fill="#fff"/><path d="M62 36h18l5 10H57z" fill="#d6002a"/><path d="M22 14h10v32H22z" fill="#fff"/><path d="M22 30h10v16H22z" fill="#1c7c86"/></svg><i></i>';
 const F=['bud','who','nm','ct','ln','ms'],hot=window.claude?.hot;
 hot?.snapshot?.(()=>({f:F.map(i=>$(i).value),a:ans()}));
 const start=d=>{d?.f?.forEach((x,i)=>{$(F[i]).value=x});d?.a?.forEach((x,i)=>{if(x!==null)$(`q${i}${x?'y':'n'}`).checked=true});calc();check();show()};
