@@ -75,21 +75,21 @@ nav a:hover,nav a[aria-current]{border-color:var(--red)}
 .tz small{display:block;font-size:13px;font-weight:400;margin-top:4px}
 .tag{background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:5px 10px;display:block;text-align:center;margin:12px auto 0;width:max-content;max-width:100%}
 .cap{font-size:14px;margin:26px auto 0;max-width:520px}
-.hero>.hp{padding:0;position:relative;background:#d1011e;color:#fff;overflow:hidden}
-.hp img{display:block;width:100%;height:auto;aspect-ratio:1/1.05;object-fit:cover;object-position:50% 52%}
-.hp p{position:absolute;left:16px;right:16px;bottom:14px;text-align:center;font-size:14px;max-width:none}
-@media(min-width:900px){.hp img{position:absolute;inset:0;height:100%;aspect-ratio:auto}.hero{min-height:max(640px,46vw)}}
+.hero>.hp{padding:28px 16px 22px;background:#d1011e;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.hp img{display:block;width:min(100%,300px);height:auto;-webkit-mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(transparent,#000 4%,#000 94%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(transparent,#000 4%,#000 94%,transparent);mask-composite:intersect}
+.hp p{font-size:15px;text-align:center;max-width:none}
+@media(min-width:900px){.hp img{width:min(78%,520px)}.hero{min-height:620px}}
 </style>
 <section class="hero">
 <div class="txt">
 <h1>PR, который можно посчитать</h1>
-<p class="lead">Приводим читателей на информационные материалы: релизы, статьи и спецпроекты. Тизеры стоят на 600+ площадках. Вы видите, сколько людей заметили материал, перешли и дочитали.</p>
+<p class="lead">Приводим читателей на информационные материалы: релизы, статьи и спецпроекты. Тизеры стоят на 600+ площадках СМИ. Вы видите, сколько людей заметили материал, перешли и дочитали.</p>
 <p><b>Охват бесплатно. Платите только за переходы.</b></p>
 <div class="acts"><button class="btn" data-go="calc">Рассчитать кампанию</button><button class="btn alt" data-go="report">Посмотреть отчёт</button></div>
 <p class="note">Переход от 5 до 20 ₽. Бюджет от 150 000 ₽, НДС 5% включён</p>
 </div>
 <div class="hp">
-<img src="img/home.jpg" width="1500" height="1874" alt="Телефоны с сайтами Forbes, ТАСС и Коммерсантъ, перед ними карточка анонса клиента"><p>Площадки нашей сети. Анонс показан для примера.</p></div>
+<img src="img/home.jpg?v=2" width="1400" height="1521" alt="Телефоны с сайтами Forbes, ТАСС и Коммерсантъ, перед ними карточка анонса клиента"><p>Площадки нашей сети. Анонс показан для примера.</p></div>
 </section>
 
 <div hidden><div class="tz">
