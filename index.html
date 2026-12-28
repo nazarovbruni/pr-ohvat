@@ -414,7 +414,7 @@ details p{padding:0 0 20px}
 <style>
 .ex{width:100%;height:auto;display:block}.ex text{font:600 17px Onest,Arial,sans-serif}
 </style>
-<section class="band black ph"><div class="in two"><div><h1>Обмен трафиком для медиа и блогов</h1><p>Поставьте блок рекомендаций и обменивайтесь читателями с сетью из 600+ площадок. Без рекламного бюджета.</p><a class="btn" href="#contacts">Подключить сайт</a></div>
+<section class="band black ph"><div class="in two"><div><h1>Обмен трафиком для медиа и блогов</h1><p>Поставьте блок рекомендаций и обменивайтесь читателями с сетью из 600+ площадок. Без рекламного бюджета.</p><a class="btn" href="#contacts" data-msg="Здравствуйте! Хотим подключить свой сайт к обмену трафиком. Адрес сайта: ">Подключить сайт</a></div>
 <svg class="ex" viewBox="0 0 480 330" role="img" aria-label="Ваш сайт и сайты сети обмениваются читателями"><rect x="10" y="60" width="180" height="210" fill="#fff"/><rect x="10" y="60" width="180" height="34" fill="#d6002a"/><text x="24" y="83" fill="#fff">Ваш сайт</text><g fill="#cfcfcf"><rect x="24" y="110" width="150" height="54"/><rect x="24" y="176" width="150" height="8"/><rect x="24" y="192" width="110" height="8"/></g><g fill="#d6002a"><rect x="24" y="216" width="44" height="38"/><rect x="77" y="216" width="44" height="38"/><rect x="130" y="216" width="44" height="38"/></g><g fill="#fff"><rect x="330" y="20" width="140" height="80"/><rect x="330" y="125" width="140" height="80"/><rect x="330" y="230" width="140" height="80"/></g><g fill="#000"><text x="344" y="66">Новости</text><text x="344" y="171">Журнал</text><text x="344" y="276">Блог</text></g><g fill="none" stroke-width="5"><path d="M200 130H308" stroke="#fff"/><path d="M320 200H212" stroke="#ff4d6d"/></g><path d="M304 120l18 10-18 10z" fill="#fff"/><path d="M216 190l-18 10 18 10z" fill="#ff4d6d"/><text x="212" y="114" fill="#fff">отдаёте</text><text x="212" y="230" fill="#fff">получаете</text></svg></div></section>
 <section class="band"><div class="in"><h2>Что умеет блок</h2><div class="cols">
 <div><h3>Фильтр по категориям</h3>Вы решаете, с какими темами обмениваться.</div>
@@ -428,58 +428,52 @@ details p{padding:0 0 20px}
 <style>
 .need{background:var(--red);color:#fff;padding:clamp(24px,3vw,40px)}.need h2{font-size:clamp(26px,2.9vw,36px);margin-bottom:22px}
 .need ul{list-style:none;padding:0}.need li{border-top:2px solid #fff;padding:14px 0;font-size:18px;line-height:1.35}.need li:last-child{padding-bottom:0}.need b{display:block;font-size:26px;font-weight:800;line-height:1.2}
-form{display:grid;gap:18px;align-content:start}form label{font-weight:600;display:grid;gap:6px}
+form{display:grid;gap:18px;align-content:start}
+.ltr{border:3px solid #000}.to{display:flex;gap:14px;padding:13px 18px;border-bottom:2px solid #000;font-size:17px}.to span{flex:0 0 46px}.to b{overflow-wrap:anywhere}
+.ltr textarea{display:block;width:100%;border:0;padding:18px;font:400 18px/1.5 Onest,Arial,sans-serif;color:#000;background:#fff;resize:vertical;min-height:230px}.ltr textarea::placeholder{color:#595959;opacity:1}
+.go{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.nod{background:#000;color:#fff;padding:22px 24px;line-height:1.5}.nod b{display:block;font-size:22px;line-height:1.2;margin-bottom:6px}form label{font-weight:600;display:grid;gap:6px}
 .ck{display:flex!important;gap:12px;align-items:flex-start;font-weight:400!important;font-size:15px}
 .ck input{width:24px;height:24px;flex:none;accent-color:var(--red)}
 #done{font-weight:600;border:3px solid var(--red);padding:14px 16px}
 </style>
 <section class="band"><div class="in two">
-<div><h1 style="margin-bottom:22px">Пришлите ссылку на материал</h1><p style="font-size:20px;margin-bottom:32px">Ответим расчётом: сколько переходов получится и на каких площадках.</p>
+<div><h1 style="margin-bottom:22px">Без анкет. Просто напишите</h1><p style="font-size:20px;margin-bottom:28px">Расскажите своими словами, что нужно. Ответим расчётом: сколько переходов получится и на каких площадках.</p>
 <div class="need"><h2>С вас три вещи. С&nbsp;нас расчёт</h2><ul><li><b>Ссылка</b>на релиз, статью или лендинг</li><li><b>ТЗ кампании</b>гео, целевая аудитория, сроки</li><li><b>Бюджет</b>от 200 000 ₽</li></ul></div></div>
 <form id="form">
-<label>Кто вы<select class="f" id="who"><option>PR-агентство</option><option>Бренд</option><option>Медиа или блог</option></select></label>
-<label>Имя<input class="f" id="nm" autocomplete="name" required></label>
-<label>Телефон или почта<input class="f" id="ct" required></label>
-<label>Тема материала<select class="f" id="tp"><option>Не выбрана</option></select></label>
-<label>Ссылка на материал<input class="f" id="ln" placeholder="Если уже есть"></label>
-<label>Задача<textarea class="f" id="ms" rows="4"></textarea></label>
+<div class="ltr">
+<div class="to"><span>Кому</span><b>pr@mibrf.ru</b></div>
+<div class="to"><span>Тема</span><b>Запрос с сайта PR-охват</b></div>
+<textarea id="ms" rows="9" aria-label="Текст письма" placeholder="Здравствуйте! У нас вышел релиз, вот ссылка. Хотим, чтобы его прочитали в Москве и Казани. Бюджет 300 тысяч, старт в феврале. Что получится?"></textarea>
+</div>
+<div class="go"><button class="btn">Открыть в моей почте</button><button class="btn alt" type="button" id="cp">Скопировать адрес</button></div>
+<p id="done" role="status" hidden></p>
+<div class="nod"><b>Сайт не собирает ваши данные</b>Мы не просим имя и телефон и ничего здесь не сохраняем. Письмо уходит с вашей почты на нашу, и вы сами решаете, что в нём написать.</div>
 <p class="note"><b>PR-охват работает на охват и узнаваемость.</b> Прямых заявок и продаж <a href="#home" data-exp>не гарантируем</a>.</p>
-<p class="note">Перед отправкой покажем <a href="#consent">согласие на обработку персональных данных</a> и <a href="#policy">политику</a>.</p>
-<button class="btn">Получить расчёт</button>
-<p id="done" role="status" hidden>Открываем вашу почту с готовым письмом. Проверьте его и нажмите «Отправить». Если почта не открылась, напишите нам: <a href="mailto:pr@mibrf.ru">pr@mibrf.ru</a></p>
 </form></div></section>
 </div>
 <style>
 .doc h1{font-size:clamp(30px,4vw,46px);margin-bottom:28px;max-width:22ch;overflow-wrap:break-word;hyphens:auto}
 .doc h3{margin:30px 0 8px}.doc p+p{margin-top:12px}.doc ul{padding-left:22px;margin:10px 0;max-width:66ch}.doc li{margin-bottom:6px}
-dialog{border:0;padding:0;width:min(680px,calc(100vw - 24px));max-height:calc(100dvh - 24px);color:#000;background:#fff;overflow:hidden}
-dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:rgba(0,0,0,.75)}
-dialog>h2{font-size:clamp(23px,3vw,30px);margin:0;padding:22px clamp(18px,4vw,32px) 16px;border-bottom:3px solid #000}
-dialog .sc{overflow:auto;padding:18px clamp(18px,4vw,32px);flex:1}
-dialog .doc h3{font-size:18px;margin:18px 0 4px}dialog details{margin-top:22px}
-dialog .ft{border-top:3px solid #000;padding:16px clamp(18px,4vw,32px) 20px;display:grid;gap:14px}
-dialog .ft label{display:flex;gap:12px;font-weight:600;align-items:flex-start;cursor:pointer}dialog .ft input{width:26px;height:26px;flex:none;accent-color:var(--red);margin:0}
-dialog .ft div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}
-.btn:disabled{background:#767676;border-color:#767676;cursor:not-allowed}
 </style>
 <div class="view" id="v-policy" hidden><section class="band"><div class="in doc"><h1>Политика обработки персональных данных</h1>
 <h3>1. Кто обрабатывает данные</h3>
 <p>Оператор: ООО «МИБ», ИНН 9707032638, ОГРН 1247700471787, адрес: 127055, г. Москва, ул. Палиха, д. 7-9, к. 4. Почта для обращений: <a href="mailto:pr@mibrf.ru">pr@mibrf.ru</a>.</p>
 <p>Политика составлена по Федеральному закону от 27.07.2006 № 152-ФЗ «О персональных данных» и действует для сайта PR-охват.</p>
 <h3>2. Чьи данные и какие</h3>
-<p>Мы обрабатываем данные людей, которые оставляют заявку на сайте или пишут нам на почту:</p>
-<ul><li>имя;</li><li>телефон или адрес электронной почты;</li><li>сведения, которые человек сам указал в заявке: кого представляет, тема, ссылка на материал, задача.</li></ul>
-<p>Специальные категории данных (например, о здоровье, взглядах, религии) и биометрические данные мы не собираем. Пожалуйста, не указывайте их в заявке.</p>
+<p>Мы обрабатываем данные людей, которые сами пишут нам на почту:</p>
+<ul><li>адрес электронной почты, с которого пришло письмо;</li><li>имя, телефон и другие сведения, если человек сам указал их в письме.</li></ul>
+<p>Специальные категории данных (например, о здоровье, взглядах, религии) и биометрические данные мы не собираем. Пожалуйста, не указывайте их в письме.</p>
 <h3>3. Зачем</h3>
-<ul><li>ответить на заявку и связаться с человеком;</li><li>подготовить расчёт кампании и прайс-лист;</li><li>подготовить и заключить договор, если стороны договорятся.</li></ul>
+<ul><li>ответить на письмо;</li><li>подготовить расчёт кампании и прайс-лист;</li><li>подготовить и заключить договор, если стороны договорятся.</li></ul>
 <p>Рекламные рассылки по этим данным мы не делаем. Для них нужно отдельное согласие.</p>
 <h3>4. На каком основании</h3>
-<ul><li>согласие человека: пункт 1 части 1 статьи 6 закона № 152-ФЗ;</li><li>заключение и исполнение договора по инициативе человека: пункт 5 части 1 статьи 6 закона № 152-ФЗ;</li><li>обязанности, которые возлагает на оператора закон: пункт 2 части 1 статьи 6 закона № 152-ФЗ.</li></ul>
+<ul><li>заключение и исполнение договора по инициативе человека: пункт 5 части 1 статьи 6 закона № 152-ФЗ;</li><li>законный интерес оператора ответить на обращение: пункт 7 части 1 статьи 6 закона № 152-ФЗ;</li><li>обязанности, которые возлагает на оператора закон: пункт 2 части 1 статьи 6 закона № 152-ФЗ.</li></ul>
 <h3>5. Что мы делаем с данными</h3>
 <p>Собираем, записываем, систематизируем, накапливаем, храним, уточняем, извлекаем, используем, блокируем, удаляем и уничтожаем. Обработка смешанная: с помощью компьютеров и без них.</p>
 <p>Запись и хранение данных граждан России ведём в базах, которые находятся на территории России.</p>
-<h3>6. Как устроена заявка на сайте</h3>
-<p>Сайт сам не сохраняет заявку. После согласия открывается почтовая программа посетителя с готовым письмом, и человек отправляет его сам.</p>
+<h3>6. Сайт данные не собирает</h3>
+<p>На сайте нет анкет. Текст письма, который посетитель набирает на странице «Контакты», сайт никуда не передаёт и не сохраняет. Кнопка открывает почтовую программу посетителя, и человек отправляет письмо сам.</p>
 <p>Сайт не ставит файлы cookie и не использует счётчики посещений. Технические данные соединения, в том числе IP-адрес, получает хостинг GitHub, на котором размещён сайт.</p>
 <h3>7. Кому передаём</h3>
 <p>Третьим лицам данные не передаём и не публикуем. Исключение: случаи, когда передать их требует закон.</p>
@@ -488,21 +482,10 @@ dialog .ft div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100
 <h3>9. Как защищаем</h3>
 <ul><li>назначаем ответственного за работу с персональными данными;</li><li>даём доступ только сотрудникам, которым он нужен для работы;</li><li>используем пароли и средства защиты от вредоносных программ;</li><li>проверяем, как соблюдаются эти правила.</li></ul>
 <h3>10. Какие права есть у человека</h3>
-<ul><li>узнать, какие его данные мы обрабатываем, зачем и на каком основании;</li><li>потребовать уточнить, заблокировать или уничтожить данные;</li><li>отозвать согласие в любой момент;</li><li>потребовать прекратить обработку;</li><li>обжаловать наши действия в Роскомнадзоре или в суде.</li></ul>
-<p>Для этого напишите на <a href="mailto:pr@mibrf.ru">pr@mibrf.ru</a>. Ответим в течение 10 рабочих дней. После отзыва согласия прекратим обработку и уничтожим данные в течение 30 дней, если у нас нет другого законного основания их хранить.</p>
+<ul><li>узнать, какие его данные мы обрабатываем, зачем и на каком основании;</li><li>потребовать уточнить, заблокировать или уничтожить данные;</li><li>потребовать прекратить обработку;</li><li>обжаловать наши действия в Роскомнадзоре или в суде.</li></ul>
+<p>Для этого напишите на <a href="mailto:pr@mibrf.ru">pr@mibrf.ru</a>. Ответим и по требованию прекратим обработку в течение 10 рабочих дней, если закон не обязывает нас хранить эти данные дальше.</p>
 <h3>11. Изменения</h3>
-<p>Мы можем обновить политику. Действующая редакция всегда опубликована на этой странице. Редакция от 28 декабря 2026 года.</p>
-<p style="margin-top:32px"><a href="#consent">Согласие на обработку персональных данных</a></p></div></section></div>
-
-<div class="view" id="v-consent" hidden><section class="band"><div class="in doc"><h1>Согласие на обработку персональных данных</h1>
-<p>Я свободно, своей волей и в своём интересе даю согласие оператору ООО «МИБ», ИНН 9707032638, ОГРН 1247700471787, адрес: 127055, г. Москва, ул. Палиха, д. 7-9, к. 4, на обработку моих персональных данных.</p>
-<h3>Какие данные</h3><p>Имя, телефон или адрес электронной почты, а также сведения, которые я указал в заявке: кого представляю, тема, ссылка на материал, задача.</p>
-<h3>Для чего</h3><p>Чтобы ответить на мою заявку, связаться со мной, подготовить расчёт кампании и прайс-лист.</p>
-<h3>Что можно делать с данными</h3><p>Собирать, записывать, систематизировать, накапливать, хранить, уточнять, извлекать, использовать, блокировать, удалять и уничтожать, с помощью компьютеров и без них. Передавать третьим лицам и публиковать нельзя.</p>
-<h3>На какой срок</h3><p>До достижения этих целей, но не дольше одного года с моего последнего обращения, либо до отзыва согласия.</p>
-<h3>Как отозвать</h3><p>Написать на <a href="mailto:pr@mibrf.ru">pr@mibrf.ru</a>. Отзыв возможен в любой момент.</p>
-<p>Редакция от 28 декабря 2026 года.</p>
-<p style="margin-top:32px"><a href="#policy">Политика обработки персональных данных</a></p></div></section></div>
+<p>Мы можем обновить политику. Действующая редакция всегда опубликована на этой странице. Редакция от 28 декабря 2026 года.</p></div></section></div>
 
 <style>
 .who>div{border-top:4px solid #000;padding-top:22px;display:flex;flex-direction:column;align-items:flex-start}.who .btn{margin-top:auto}#who-all.k li:has(a[href="#kombo"]){display:none}
@@ -517,9 +500,7 @@ dialog .ft div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100
 <a class="btn" href="#contacts">Рассказать о новости</a></div>
 </div></section>
 </main>
-<dialog id="dlg" aria-labelledby="dlgt"><h2 id="dlgt">Согласие на обработку персональных данных</h2>
-<div class="sc" tabindex="0"><div class="doc" id="dc"></div><details><summary>Политика обработки персональных данных</summary><div class="doc" id="dp"></div></details></div>
-<div class="ft"><label><input type="checkbox" id="ok">Я прочитал текст и даю согласие на обработку моих персональных данных</label><div><button class="btn" id="yes" type="button" disabled>Согласен, отправить</button><button class="btn alt" id="no" type="button">Отмена</button></div></div></dialog>
+
 
 <style>footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:flex-start}.req p{font-size:16px}.req p a[href^=mailto]{font-size:20px;font-weight:600}footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px}</style>
 <footer class="band black" style="padding-block:36px"><div class="in"><div class="req"><span class="logo">PR-охват</span><p><a href="mailto:pr@mibrf.ru">pr@mibrf.ru</a></p><p>ООО «МИБ»<br>ИНН 9707032638 / ОГРН 1247700471787<br>127055, г. Москва, ул. Палиха, д. 7-9, к. 4</p><p><a href="#policy">Политика обработки персональных данных</a></p></div><div><a href="#home">PR-охват</a><a href="#formats">Форматы</a><a href="#kombo">Комбо</a><a href="#info">Реклама или информация</a><a href="#media">Медиа-партнёрам</a><a href="#contacts">Контакты</a></div></div></footer>
@@ -527,11 +508,11 @@ dialog .ft div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100
 <script>
 {
 const $=i=>document.getElementById(i),nf=n=>Math.floor(n).toLocaleString('ru-RU');
-const V=['home','formats','kombo','info','media','contacts','policy','consent'];
+const V=['home','formats','kombo','info','media','contacts','policy'];
 function show(){
   const h=location.hash.slice(1),v=V.includes(h)?h:'home';
   V.forEach(x=>$('v-'+x).hidden=x!==v);
-  $('who-all').hidden=['media','contacts','policy','consent'].includes(v);$('who-all').classList.toggle('k',v==='kombo');
+  $('who-all').hidden=['media','contacts','policy'].includes(v);$('who-all').classList.toggle('k',v==='kombo');
   document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   $('menu').classList.remove('open');$('burger').setAttribute('aria-expanded','false');
   scrollTo(0,0);
@@ -543,14 +524,10 @@ $('fun').innerHTML=[['Увидели анонс','2 500 000',100],['Кликну
 function calc(){const b=+$('bud').value;$('budo').textContent=nf(b)+' ₽';$('clk').textContent=nf(b/20)+' – '+nf(b/5)}
 document.querySelector('[data-exp]').onclick=e=>{e.preventDefault();location.hash='home';setTimeout(()=>$('expect').scrollIntoView(),60)};
 $('bud').oninput=calc;
-const inner=v=>{const d=document.querySelector('#v-'+v+' .doc').cloneNode(true);d.querySelector('h1').remove();d.lastElementChild.remove();return d.innerHTML};
-$('dc').innerHTML=inner('consent');$('dp').innerHTML=inner('policy');
-$('form').onsubmit=e=>{e.preventDefault();$('done').hidden=true;$('ok').checked=false;$('yes').disabled=true;$('dlg').showModal();document.querySelector('#dlg .sc').scrollTop=0};
-$('ok').onchange=()=>{$('yes').disabled=!$('ok').checked};
-$('no').onclick=()=>$('dlg').close();
-$('yes').onclick=()=>{$('dlg').close();$('done').hidden=false;
-  const t=[['Кто вы','who'],['Имя','nm'],['Телефон или почта','ct'],['Тема материала','tp'],['Ссылка на материал','ln'],['Задача','ms']].map(([a,i])=>a+': '+($(i).value.trim()||'не указано')).join('\r\n')+'\r\n\r\nСогласие на обработку персональных данных (редакция от 28.12.2026) дано на сайте '+new Date().toLocaleString('ru-RU');
-  location.href='mailto:pr@mibrf.ru?subject='+encodeURIComponent('Заявка с сайта PR-охват')+'&body='+encodeURIComponent(t)};
+const say=t=>{$('done').innerHTML=t;$('done').hidden=false},AD='pr@mibrf.ru';
+$('form').onsubmit=e=>{e.preventDefault();say('Открываем вашу почту. Проверьте письмо и нажмите «Отправить». Если почта не открылась, напишите сами: <a href="mailto:'+AD+'">'+AD+'</a>');
+  location.href='mailto:'+AD+'?subject='+encodeURIComponent('Запрос с сайта PR-охват')+'&body='+encodeURIComponent($('ms').value.replace(/\r?\n/g,'\r\n'))};
+$('cp').onclick=()=>navigator.clipboard.writeText(AD).then(()=>say('Адрес скопирован: '+AD),()=>say('Наш адрес: '+AD));
 
 const lap='<svg viewBox="0 0 90 56"><rect x="16" y="4" width="58" height="38" fill="#000"/><rect x="20" y="8" width="50" height="30" fill="#9cc9dd"/><path d="M6 44h78l-6 8H12z" fill="#555"/></svg>';
 const card=(m,h)=>`<div class="${h?'hot':''}">${lap}Модель ${m}<b>79 990 ₽</b>${h?'Лучший выбор для работы<i>Купить сейчас</i>':'15,6″, 16 ГБ, 512 ГБ'}</div>`;
@@ -586,11 +563,12 @@ $('f8').innerHTML=[
 ['Фулскрин','Две крупные карточки на весь экран со счётчиком до закрытия.',M+ln(100,96,100,70)+'<div class="cov"><span class="cl">5 сек.</span>'+cd(0,1)+cd(2)+'</div>'],
 ['Возвратная страница','Подборка, которую видит читатель, когда собирается уйти.','<div class="m" style="border:0;font-size:18px;line-height:1.2">Уже уходите? У нас много интересного</div><div class="g">'+cd(0,1)+cd(1)+cd(3)+cd(2)+'</div>']
 ].map(([t,d,h])=>`<div><div class="ph1"><div>${h}</div></div><h3>${t}</h3><p>${d}</p></div>`).join('');
-const TP=['Недвижимость','Финансы','Авто','Технологии','Здоровье','Образование','Путешествия','Еда и напитки','Товары для дома','Культура и события','Промышленность','Другая тема'],PM='Пришлите, пожалуйста, прайс-лист.';
-$('tp').insertAdjacentHTML('beforeend',TP.map(t=>`<option>${t}</option>`).join(''));
+const TP=['Недвижимость','Финансы','Авто','Технологии','Здоровье','Образование','Путешествия','Еда и напитки','Товары для дома','Культура и события','Промышленность','Другая тема'];
 $('tps').innerHTML=TP.map(t=>`<a href="#contacts" data-price="${t}">${t}</a>`).join('');
-document.querySelectorAll('[data-price]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.price)$('tp').value=a.dataset.price;if(!$('ms').value.trim())$('ms').value=PM}));
-const F=['bud','who','nm','ct','ln','ms','tp'],hot=window.claude?.hot;
+let auto='';
+document.querySelectorAll('[data-price],[data-msg]').forEach(a=>a.addEventListener('click',()=>{if($('ms').value.trim()&&$('ms').value!==auto)return;
+  auto=$('ms').value=a.dataset.msg||('Здравствуйте! Пришлите, пожалуйста, прайс-лист.'+(a.dataset.price?' Наша тема: '+a.dataset.price.toLowerCase()+'.':''))}));
+const F=['bud','ms'],hot=window.claude?.hot;
 hot?.snapshot?.(()=>({f:F.map(i=>$(i).value),a:ans()}));
 const start=d=>{d?.f?.forEach((x,i)=>{$(F[i]).value=x});d?.a?.forEach((x,i)=>{if(x!==null)$(`q${i}${x?'y':'n'}`).checked=true});calc();check();show()};
 hot?.ready?hot.ready(start):start(hot?.data);
